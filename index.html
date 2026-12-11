@@ -19,11 +19,11 @@
 
 <style>
 :root{
-  /* Paleta: perola, bege rose, terracota e azul golfinho */
+  /* Paleta: perola, bege rose, terracota, verde claro e azul golfinho */
   --bg:#F0EDE4; --alt:#E3D6C5; --line:#D8CBB8;
   --title:#2A1E17; --text:#3A2E27; --muted:#625549;
   --roxo:#974315; --lav:#F4E2D4;
-  --branco:#FAF7F1; --verde:#788990;
+  --branco:#FAF7F1; --verde:#8D957E; --azul:#788990;
   --pad:40px; --nav:68px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -90,7 +90,7 @@ h3{font-weight:600;letter-spacing:-0.03em}
 /* Selo Brilho */
 .selo-brilho{position:absolute;left:-28px;bottom:28px;width:124px;height:124px;border-radius:50%;background:var(--branco);border:1px solid var(--line);display:grid;place-items:center}
 .selo-brilho svg{position:absolute;inset:0;width:100%;height:100%;animation:girar 22s linear infinite}
-.selo-meio{width:44px;height:44px;border-radius:50%;background:var(--lav);color:var(--roxo);display:grid;place-items:center;font-size:18px;line-height:1}
+.selo-meio{width:44px;height:44px;border-radius:50%;background:var(--azul);color:var(--branco);display:grid;place-items:center;font-size:18px;line-height:1}
 @keyframes girar{to{transform:rotate(360deg)}}
 
 /* Sobre mim */
@@ -133,6 +133,7 @@ h3{font-weight:600;letter-spacing:-0.03em}
 .dest-grid .vcard:nth-child(2){order:1}
 .dest-grid .vcard:nth-child(3){order:3}
 .forte .vbox{outline:2px solid var(--roxo);outline-offset:4px}
+.vbox:not(.vazio):hover{box-shadow:0 0 0 2px var(--azul)}
 .forte-leg{display:inline-block;font-size:13px;font-weight:600;color:var(--roxo);background:var(--lav);padding:6px 12px;border-radius:999px;margin-bottom:14px;line-height:1.2}
 .leg-espaco{height:41px}
 
@@ -141,7 +142,7 @@ h3{font-weight:600;letter-spacing:-0.03em}
 .atalhos a{border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-size:14px;color:var(--text);background:var(--branco);transition:border-color .15s}
 .atalhos a:hover,.atalhos a.ativo{border-color:var(--roxo);color:var(--roxo)}
 .nicho{margin-top:64px;scroll-margin-top:calc(var(--nav) + 16px)}
-.nicho-top{display:flex;align-items:center;gap:16px;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:24px}
+.nicho-top{display:flex;align-items:center;gap:16px;padding-bottom:18px;border-bottom:1px solid var(--azul);margin-bottom:24px}
 .nicho-top h3{font-size:26px;text-transform:capitalize}
 .n-qtd{font-size:14px;color:var(--muted)}
 .n-min{font-size:13px;font-weight:500;color:var(--roxo);background:var(--lav);padding:5px 12px;border-radius:999px;line-height:1.2}
@@ -161,8 +162,8 @@ h3{font-weight:600;letter-spacing:-0.03em}
 .elogio blockquote{font-size:16px;color:var(--text);line-height:1.6}
 .elogio .quem b{display:block;color:var(--title);font-weight:600;font-size:15px}
 .elogio .quem span{font-size:13px;color:var(--muted)}
-.elogio.vazio{border:1.5px dashed #B9A68F;background:transparent;justify-content:center;align-items:center;text-align:center;color:var(--muted);min-height:220px;font-size:14px}
-.elogio.vazio svg{width:28px;height:28px;color:#9A8977}
+.elogio.vazio{border:1.5px dashed var(--azul);background:transparent;justify-content:center;align-items:center;text-align:center;color:var(--muted);min-height:220px;font-size:14px}
+.elogio.vazio svg{width:28px;height:28px;color:var(--azul)}
 .marcas-tit{font-size:14px;color:var(--muted);margin-top:56px;font-weight:500}
 .pilulas{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .pilulas span{background:var(--branco);border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-size:14px;color:var(--text)}
